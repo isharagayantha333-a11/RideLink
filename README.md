@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RideLink — Smart Mobility Platform
 
 ## One-click startup (Windows)
@@ -201,3 +202,7 @@ Configure a Stripe webhook to point to `http://localhost:8084/api/fare/webhooks/
 ## Local build checks
 
 From each backend service directory, run `mvn clean test` (the Driver & Vehicle service also includes `mvnw.cmd`). From `frontend`, run `npm ci` then `npm run build`. Start MongoDB first, then the four services, then Vite. Open each service's Swagger UI at ports 8081–8084 to exercise the APIs.
+=======
+# RideLink
+RideLink is a smart ride-hailing platform featuring passenger and driver management, vehicle management, GPS-based driver matching, live tracking, fare estimation, payments, and reviews. Service 3 handles ride request creation, driver assignment, and ride lifecycle management. Built with Java 21, Spring Boot, MongoDB, and Swagger/OpenAPI.
+>>>>>>> a4231ee73c386c3642b44547d7e65ca77f86f662
