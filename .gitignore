@@ -1,0 +1,17 @@
+**/target/
+**/node_modules/
+**/dist/
+.env
+.env.*
+!.env.example
+*.log
+.idea/
+.vscode/
+.DS_Store
+health-monitoring-backup-*/
+
+/frontend/.env.example
+# Local backup files
+frontend/src/*-backup.*
+frontend/src/*.backup
+frontend/src/*-before-final.*

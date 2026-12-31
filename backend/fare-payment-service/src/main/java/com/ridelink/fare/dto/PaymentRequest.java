@@ -1,0 +1,3 @@
+package com.ridelink.fare.dto;
+import jakarta.validation.constraints.NotBlank;import jakarta.validation.constraints.Positive;
+public class PaymentRequest{@NotBlank private String rideId;@Positive private double amount;private String driverId;private String ownerEmail;public String getRideId(){return rideId;}public void setRideId(String v){rideId=v;}public String getDriverId(){return driverId;}public void setDriverId(String v){driverId=v;}public String getOwnerEmail(){return ownerEmail;}public void setOwnerEmail(String v){ownerEmail=v;}public double getAmount(){return amount;}public void setAmount(double v){amount=v;}}

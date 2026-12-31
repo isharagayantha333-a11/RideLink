@@ -1,0 +1,14 @@
+RIDELINK - ONE-CLICK START
+
+1. Install Java JDK 21, Apache Maven, Node.js 20.19+ (or 22.12+), and Docker Desktop.
+2. Start Docker Desktop and wait until it is running.
+3. Double-click START-RIDELINK.bat.
+4. The launcher starts MongoDB, installs frontend packages, and opens terminals for all 4 backend microservices plus the frontend.
+5. Wait for all service terminals to finish starting.
+6. Open http://localhost:5173 in your browser.
+
+IMPORTANT:
+- Keep all opened service terminal windows running while using RideLink.
+- The first start needs internet access to download Maven/npm dependencies and the MongoDB Docker image.
+- If a terminal shows an error, keep it open and share the error text for troubleshooting.
+- This launcher starts the components together; it does not mean every business workflow has passed end-to-end testing.

@@ -1,0 +1,1 @@
+package com.ridelink.fare.dto; public record FareEstimateResponse(String pickup,String destination,double distanceKm,double estimatedFare,String rule){}

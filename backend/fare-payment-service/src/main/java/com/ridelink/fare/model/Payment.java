@@ -1,0 +1,7 @@
+package com.ridelink.fare.model;
+import org.springframework.data.annotation.Id;import org.springframework.data.mongodb.core.mapping.Document;
+@Document(collection="payments") public class Payment{
+ @Id private String id;private String rideId;private double amount;private PaymentStatus status;private String receiptNumber;private String driverId;private String ownerEmail;private double platformFee;private double driverEarnings;private String gatewaySessionId;
+ public Payment(){} public Payment(String rideId,double amount){this.rideId=rideId;this.amount=amount;this.status=PaymentStatus.PENDING;}
+ public String getId(){return id;}public void setId(String v){id=v;}public String getRideId(){return rideId;}public void setRideId(String v){rideId=v;}public double getAmount(){return amount;}public void setAmount(double v){amount=v;}public PaymentStatus getStatus(){return status;}public void setStatus(PaymentStatus v){status=v;}public String getReceiptNumber(){return receiptNumber;}public void setReceiptNumber(String v){receiptNumber=v;}public String getDriverId(){return driverId;}public void setDriverId(String v){driverId=v;}public String getOwnerEmail(){return ownerEmail;}public void setOwnerEmail(String v){ownerEmail=v;}public double getPlatformFee(){return platformFee;}public void setPlatformFee(double v){platformFee=v;}public double getDriverEarnings(){return driverEarnings;}public void setDriverEarnings(double v){driverEarnings=v;}public String getGatewaySessionId(){return gatewaySessionId;}public void setGatewaySessionId(String v){gatewaySessionId=v;}
+}
